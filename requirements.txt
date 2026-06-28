@@ -1,0 +1,13 @@
+fastapi
+streamlit
+scikit-learn
+xgboost
+lightgbm
+catboost
+pandas
+numpy
+shap
+plotly
+mlflow
+uvicorn
+python-multipart
